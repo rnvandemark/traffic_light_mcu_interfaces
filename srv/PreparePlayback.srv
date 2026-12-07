@@ -1,0 +1,9 @@
+# Request to prepare the given plan for playback.
+
+# The plan to prepare.
+TrafficLightPlan plan
+
+---
+
+# Whether or not the process was successful.
+bool success

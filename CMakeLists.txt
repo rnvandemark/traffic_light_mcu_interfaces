@@ -16,9 +16,10 @@ find_package(builtin_interfaces REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 
 rosidl_generate_interfaces(traffic_light_mcu_interfaces
-    "msg/ConsolidatedUpdate.msg"
-    "msg/SparsePlaybackUpdate.msg"
-    "msg/TrafficLightStates.msg"
+    "msg/PlaybackEvent.msg"
+    "msg/TrafficLightPlan.msg"
+    "msg/TrafficLightState.msg"
+    "srv/PreparePlayback.srv"
     DEPENDENCIES builtin_interfaces
 )
 
